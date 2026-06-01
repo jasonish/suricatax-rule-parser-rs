@@ -1,5 +1,5 @@
 [package]
-name = "rulejs"
+name = "suri2json"
 version.workspace = true
 edition.workspace = true
 authors.workspace = true

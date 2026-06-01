@@ -1,5 +1,5 @@
 [workspace]
-members = [".", "rulejs", "fuzz"]
+members = [".", "suri2json", "fuzz"]
 
 [workspace.package]
 version = "0.2.0-alpha.1"
@@ -22,7 +22,7 @@ readme = "README.md"
 documentation = "https://docs.rs/suricatax-rule-parser"
 keywords = ["suricata", "ids", "rules", "parser"]
 categories = ["parser-implementations"]
-exclude = ["/.github/**", "/fuzz/**", "/rulejs/**"]
+exclude = ["/.github/**", "/fuzz/**", "/suri2json/**"]
 
 [dependencies]
 nom = "8.0.0"
